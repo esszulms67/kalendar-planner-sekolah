@@ -1,26 +1,29 @@
-KALENDAR PLANNER SEKOLAH - PROTOTIP 1.0
+KALENDAR PLANNER SEKOLAH 2.0
+Paparan utama: Kalendar Bulanan
 
-Identiti contoh:
-- Sekolah: SEKOLAH KEBANGSAAN BUKIT JEROK
-- Logo: logo-skbj.jpg (imej asal yang dibekalkan)
+Fail utama:
+- index.html
+- app.js
+- logo-skbj.jpg
+- icon.svg
+- manifest.webmanifest
+- sw.js
 
-Fail:
-- index.html: antaramuka aplikasi
-- app.js: fungsi aplikasi dan Google Drive
-- manifest.webmanifest: tetapan pemasangan PWA
-- sw.js: cache asas untuk penggunaan luar talian
-- icon.svg: ikon aplikasi
+Ciri versi 2.0:
+- Paparan kalendar bulanan
+- Penanda warna mengikut kategori
+- Catat, sunting dan padam aktiviti
+- Aktiviti berulang mingguan atau bulanan sehingga tarikh dipilih
+- Carian dan tapisan senarai aktiviti
+- Laporan bulanan/tahunan dan cetakan/Simpan PDF melalui pelayar
+- Muat turun dan import sandaran JSON
+- Peringatan notifikasi semasa aplikasi dibuka (kebenaran notifikasi diperlukan)
+- Identiti sekolah dan logo boleh ditukar
 
-CARA UJI:
-Aplikasi PWA perlu dijalankan melalui hosting HTTPS (contohnya GitHub Pages). Buka URL hosting menggunakan Chrome Android atau Safari iPhone dan pilih Add to Home Screen / Tambah ke Skrin Utama.
+PENTING:
+Data disimpan pada storan pelayar/peranti. Muat turun sandaran JSON secara berkala dan simpan di Google Drive sendiri.
+Sambungan Google Drive automatik belum dikonfigurasi. Ia memerlukan Google OAuth Client ID dan ujian kebenaran Drive.
+Notifikasi tidak dijamin berjalan apabila pelayar ditutup atau peranti tidak menjalankan aplikasi.
 
-GOOGLE DRIVE:
-Sambungan Google Drive memerlukan Google OAuth Client ID. Dalam Google Cloud Console:
-1. Cipta projek dan aktifkan Google Drive API.
-2. Konfigurasi OAuth consent screen.
-3. Cipta OAuth Client ID jenis Web application.
-4. Tambah domain hosting dalam Authorized JavaScript origins.
-5. Salin Client ID dan gantikan nilai GOOGLE_CLIENT_ID dalam app.js.
-6. Deploy semula melalui HTTPS.
-
-Nota: Prototaip ini menyimpan data pada peranti menggunakan localStorage. Google Drive appDataFolder hanya menyimpan fail sandaran tersembunyi khusus untuk aplikasi. Sambungan memerlukan kebenaran pengguna. Sandaran automatik berjadual/berterusan memerlukan sesi akses Google yang masih sah; prototaip ini menyediakan sandaran apabila pengguna menekan butang atau menyambungkan akaun.
+Untuk kemas kini GitHub Pages:
+Muat naik dan gantikan fail index.html, app.js, sw.js, README.txt serta fail aset yang diperlukan pada root repository, kemudian Commit changes. Jangan padam fail lain yang tidak berkaitan.
