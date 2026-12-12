@@ -1,29 +1,21 @@
-KALENDAR PLANNER SEKOLAH 2.0
-Paparan utama: Kalendar Bulanan
+KALENDAR PLANNER SEKOLAH 2.1
 
-Fail utama:
-- index.html
-- app.js
-- logo-skbj.jpg
-- icon.svg
-- manifest.webmanifest
-- sw.js
+Ciri versi 2.1:
+- Paparan utama kalendar bulanan dikekalkan.
+- Laporan rasmi dengan logo dan nama sekolah.
+- Pecahan aktiviti mengikut kategori.
+- Senarai aktiviti dengan tarikh, masa, tempat, anjuran dan catatan.
+- Ruang tandatangan Guru Besar.
+- Cetakan takwim tahunan 12 bulan.
+- Sandaran/import JSON dikekalkan.
 
-Ciri versi 2.0:
-- Paparan kalendar bulanan
-- Penanda warna mengikut kategori
-- Catat, sunting dan padam aktiviti
-- Aktiviti berulang mingguan atau bulanan sehingga tarikh dipilih
-- Carian dan tapisan senarai aktiviti
-- Laporan bulanan/tahunan dan cetakan/Simpan PDF melalui pelayar
-- Muat turun dan import sandaran JSON
-- Peringatan notifikasi semasa aplikasi dibuka (kebenaran notifikasi diperlukan)
-- Identiti sekolah dan logo boleh ditukar
+PENTING: Data aktiviti disimpan dalam localStorage pelayar menggunakan kunci kps_data_v1. Versi ini mengekalkan kunci tersebut supaya rekod sedia ada pada peranti/pelayar yang sama boleh dibaca. Sebelum menggantikan fail, muat turun sandaran JSON daripada Tetapan & Sandaran.
 
-PENTING:
-Data disimpan pada storan pelayar/peranti. Muat turun sandaran JSON secara berkala dan simpan di Google Drive sendiri.
-Sambungan Google Drive automatik belum dikonfigurasi. Ia memerlukan Google OAuth Client ID dan ujian kebenaran Drive.
-Notifikasi tidak dijamin berjalan apabila pelayar ditutup atau peranti tidak menjalankan aplikasi.
+Penerbitan GitHub Pages:
+1. Buka repository kalendar-planner-sekolah.
+2. Add file > Upload files.
+3. Muat naik semua fail dalam folder ini dan gantikan fail lama apabila diminta.
+4. Commit changes.
+5. Tunggu GitHub Pages selesai diterbitkan, kemudian buka semula aplikasi dan tekan Ctrl+F5.
 
-Untuk kemas kini GitHub Pages:
-Muat naik dan gantikan fail index.html, app.js, sw.js, README.txt serta fail aset yang diperlukan pada root repository, kemudian Commit changes. Jangan padam fail lain yang tidak berkaitan.
+Nota: Sandaran Google Drive automatik belum diaktifkan; gunakan muat turun sandaran JSON dan simpan fail di Google Drive.
