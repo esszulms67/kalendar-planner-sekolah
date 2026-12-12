@@ -20,3 +20,9 @@ Penerbitan GitHub Pages:
 5. Tunggu GitHub Pages selesai diterbitkan, kemudian buka semula aplikasi dan tekan Ctrl+F5.
 
 Nota: Sandaran Google Drive automatik belum diaktifkan; gunakan muat turun sandaran JSON dan simpan fail di Google Drive.
+
+
+VERSI 2.3
+- Tetapan nama dan jawatan penyedia laporan.
+- Maklumat penyedia dipaparkan secara automatik pada ruang Disediakan oleh dalam laporan rasmi.
+- Rekod aktiviti dan kunci simpanan asal kps_data_v1 dikekalkan.
