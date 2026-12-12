@@ -26,3 +26,6 @@ VERSI 2.3
 - Tetapan nama dan jawatan penyedia laporan.
 - Maklumat penyedia dipaparkan secara automatik pada ruang Disediakan oleh dalam laporan rasmi.
 - Rekod aktiviti dan kunci simpanan asal kps_data_v1 dikekalkan.
+
+
+Tema visual: Biru, hijau, kuning dan latar putih lembut (kemas kini tema ceria). Logo asal sekolah dikekalkan.
