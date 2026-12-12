@@ -1,11 +1,12 @@
-KALENDAR PLANNER SEKOLAH 2.1
+KALENDAR PLANNER SEKOLAH 2.2
 
-Ciri versi 2.1:
+Ciri versi 2.2:
 - Paparan utama kalendar bulanan dikekalkan.
 - Laporan rasmi dengan logo dan nama sekolah.
 - Pecahan aktiviti mengikut kategori.
 - Senarai aktiviti dengan tarikh, masa, tempat, anjuran dan catatan.
-- Ruang tandatangan Guru Besar.
+- Dua ruang pengesahan: Disediakan oleh dan Disahkan oleh Guru Besar.
+- Tajuk laporan rasmi serta tempoh laporan dinyatakan dengan jelas.
 - Cetakan takwim tahunan 12 bulan.
 - Sandaran/import JSON dikekalkan.
 
